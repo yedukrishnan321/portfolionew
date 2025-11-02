@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Yedu Krishnan — Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" draggable="false">
+    <div class="container header-inner">
+      <h1 class="name">Yedu Krishnan</h1>
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-left">
+        <h2>Hello, I'm <span style="color:#7b6ef6;">Yedu Krishnan</span></h2>
+        <p class="lead">B.Tech (CSE) student passionate about building innovative, real-world solutions. I blend creativity, technology, and problem-solving to craft impactful projects like poverty prediction using machine learning.</p>
+        <div class="cta">
+          <a href="#projects" class="btn">View Projects</a>
+          <a href="resume.pdf" class="btn" style="background:linear-gradient(135deg,#f67062,#7b6ef6)">Download Resume</a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <img src="Photograph.jpg" alt="Yedu Krishnan photo" draggable="false"/>
+      </div>
+    </section>
+
+    <section id="about" class="card">
+      <h3>About Me</h3>
+      <p>I’m a highly motivated and adaptable professional with a passion for technology and learning. Currently pursuing B.Tech in Computer Science and Engineering at the College of Engineering, Thrikkaripur. I strive to apply creativity and logic to develop meaningful applications that make a difference.</p>
+    </section>
+
+    <section id="education" class="card">
+      <h3>Education</h3>
+      <ul>
+        <li><b>B.Tech, Computer Science & Engineering</b> — College of Engineering, Thrikkaripur (2021–2025)</li>
+        <li><b>HSC</b> — GHSS Cheemeni, Kasaragod (2021)</li>
+        <li><b>SSLC</b> — GVHSS Kayyur, Kasaragod (2019)</li>
+      </ul>
+    </section>
+
+    <section id="projects" class="card">
+      <h3>Projects</h3>
+      <article>
+        <h4>Predicting Poverty Level from Satellite Imagery (Final Year)</h4>
+        <p><b>Tech Stack:</b> HTML, CSS, JavaScript, Python, SQL</p>
+        <p>Developed a machine learning web app analyzing satellite imagery to assess poverty levels. Integrated CNNs for image-based predictions and traditional ML algorithms (DT, RF, LR) for survey data. Built admin and staff modules for seamless workflow.</p>
+      </article>
+
+      <article style="margin-top:15px;">
+        <h4>College Bus Tracking System</h4>
+        <p><b>Tech Stack:</b> HTML, CSS, PHP, JavaScript, MySQL, Google Maps API</p>
+        <p>Built a real-time bus tracking and management platform using Google Maps API. Designed intuitive UI for students and administrators with live GPS updates and route details.</p>
+      </article>
+    </section>
+
+    <section id="skills" class="card">
+      <h3>Skills</h3>
+      <div class="skills-grid">
+        <div>
+          <h4>Technical</h4>
+          <ul>
+            <li>Java, Python, JavaScript, SQL</li>
+            <li>HTML, CSS, PHP</li>
+            <li>Machine Learning, CNNs</li>
+            <li>Web Development & APIs</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Soft Skills</h4>
+          <ul>
+            <li>Leadership & Collaboration</li>
+            <li>Time Management</li>
+            <li>Adaptability</li>
+            <li>Creative Problem Solving</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- <section id="achievements" class="card">
+      <h3>Achievements & Extra Curricular</h3>
+      <ul>
+        <li>Active NSS Volunteer</li>
+        <li>State-level A Grade in Maths Fair Model Competition</li>
+        <li>2nd Prize in College Drawing Competition</li>
+        <li>1st Prize in College Football Competition</li>
+      </ul>
+    </section> -->
+
+    <section id="contact" class="card">
+      <h3>Contact</h3>
+      <p>Let's connect! I’m open to collaboration, internships, and projects.</p>
+      <p><b>Email:</b> <a href="mailto:yedukrishnan321@gmail.com">yedukrishnan321@gmail.com</a><br>
+      <b>Phone:</b> +91 80787 70364<br>
+      <b>Location:</b> Kasaragod, Kerala</p>
+      <form id="contactForm" class="contact-form">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="4" placeholder="Message" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+      <p class="small" style="margin-top:8px;color:#888;">This form is client-side only — please email me directly.</p>
+    </section>
+
+    <footer class="footer">
+      <p>© <span id="year"></span> Yedu Krishnan • Built with ❤️ using HTML, CSS & JS</p>
+    </footer>
+  </main>
+
+  <script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  const form=document.getElementById('contactForm');
+  form.addEventListener('submit', e=>{e.preventDefault();alert('Message form is static — please email: yedukrishnan321@gmail.com');form.reset();});
+  </script>
+</body>
+</html>
